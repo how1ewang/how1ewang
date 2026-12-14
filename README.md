@@ -22,9 +22,9 @@ I take a business from first conversation to live product on my own, with AI age
 ## How I build — one person, a team of AI agents
 
 - **AI agents are the build team.** Cursor from the first commit, Claude Code since October 2026 — often several sessions at once: a server upgrade, a credential rotation and a media migration ran in the same week.
-- **I own the what and the why.** The owner's goals become written specs and acceptance checks; an AGENTS.md, written project rules, a prompt template and persistent agent memory give every session the same context.
+- **I own the what and the why.** The owner's goals become written specs and acceptance checks; an AGENTS.md, written project rules and persistent agent memory give every session the same context.
 - **Verify, don't trust.** 980+ automated tests, scripted audits of every console screen, Mini Program page, API endpoint and media file, and my own test on a real phone before a release goes to WeChat review.
-- **Guardrails before speed.** Production, payment, credential and data changes wait for my approval; deploys are hash-verified, refuse stale code and restore the backup if a check fails.
+- **Guardrails before speed.** Production, payment, credential and data changes wait for my approval; deploys refuse stale code, hash-verify every file and restore the backup if one fails.
 
 This profile and [how1ewang.github.io](https://how1ewang.github.io/) were built the same way.
 
@@ -37,7 +37,7 @@ A biotech company sells health products through a dealer network and directly to
 - **Discovery & scope** — mapped how members, dealers, orders and money actually moved, then shaped that into 17 product areas with a phased plan: storefront first, loyalty and dealer tools next, content and training after.
 - **Implementation & integration** — a WeChat Mini Program storefront (58 screens), a staff console (39 pages), the platform behind them, and a stand-alone registration tool; 11 partner systems integrated for payments, sign-in, ERP fulfilment, cloud media and notifications — including request signing where no SDK existed.
 - **Go-live** — WeChat platform compliance, entity-change filing, food-seller registration paperwork, domain and HTTPS, a launch-readiness checklist, a zero-downtime data migration.
-- **Training & support** — an illustrated operations guide so staff run day-to-day changes without a developer; four role-based staff manuals; structured feedback rounds turned into 69 app versions; on call when something broke.
+- **Training & support** — an operations guide so staff run day-to-day changes without a developer; four role-based staff manuals; structured feedback rounds turned into 69 app versions; on call when something broke.
 - **Decisions that mattered** — a drag-and-drop page builder so marketing never waits for a developer; commission rules as console settings rather than code; automatic refunds for payments that arrive after cancellation.
 
 ### Problems solved in production
@@ -65,17 +65,17 @@ The source is private (client code). The full case study, with the decisions and
 
 ### Customer Registration System &nbsp;<sub>2026 · sole builder, with AI agents</sub>
 
-Sales staff in 20 countries were collecting customer details on paper. In ten weeks that became a phone form anyone can hand to a customer (3,423-district address picker, ID photo capture, feedback survey), a map dashboard the owner can check at any time, and a signed webhook with retry that keeps the main platform consistent without duplicate records. [Details →](https://how1ewang.github.io/#registration)
+Sales staff in 20 countries were collecting customer details on paper. In ten weeks that became a phone form anyone can hand to a customer (3,329-district address picker, ID photo capture, feedback survey), a map dashboard the owner can check at any time, and a token-authenticated webhook with retry that keeps the main platform consistent without duplicate records. [Details →](https://how1ewang.github.io/#registration)
 
 ## What I bring
 
 | Area | Evidence |
 |---|---|
 | **AI-native delivery** | One person directing AI coding agents (Claude Code, Cursor) from discovery to support; specs, tests and approval gates keep AI-written code safe in production |
-| **Integration & implementation** | 11 partner systems integrated; environments, domains, HTTPS and CDN configured; signing schemes implemented where SDKs were missing |
+| **Integration & implementation** | 11 partner systems integrated; environments, domains, HTTPS and a custom media domain on cloud storage configured; signing schemes implemented where SDKs were missing |
 | **Discovery & requirements** | An owner's goals turned into 17 scoped product areas with a phased plan |
 | **Go-live & support** | Launch checklist; zero-downtime migration planned around dealers' business hours; health checks, runbooks, audit logs; first line of support |
-| **Enablement & training** | Illustrated operations guide for non-technical staff; four role-based staff manuals and 17 operational documents; feedback rounds turned into prioritised releases |
+| **Enablement & training** | Operations guide for non-technical staff; four role-based staff manuals and 17 operational documents; feedback rounds turned into prioritised releases |
 | **Data & reporting** | Finance reconciliation and exports for the accountant; a map dashboard with four-level drill-down |
 | **Compliance & platform administration** | WeChat platform requirements, entity-change filing, food-seller registration |
 | **Communication** | English and Mandarin; owners, staff, accountants and vendors' engineers each got the document they needed |
