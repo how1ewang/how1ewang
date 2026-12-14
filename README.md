@@ -16,7 +16,7 @@ I take a business from first conversation to live product on my own, with AI age
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img alt="69 app versions · 900+ members · 17 product areas · 20 countries · 11 partner integrations · 1 person and AI agents" src="assets/stats-light.svg" width="100%">
+  <img alt="69 app versions · 900+ members · 17 product areas · 980+ automated tests · 11 partner integrations · 1 person and AI agents" src="assets/stats-light.svg" width="100%">
 </picture>
 
 ## How I build — one person, a team of AI agents
@@ -65,7 +65,7 @@ The source is private (client code). The full case study, with the decisions and
 
 ### Customer Registration System &nbsp;<sub>2026 · sole builder, with AI agents</sub>
 
-Sales staff in 20 countries were collecting customer details on paper. In ten weeks that became a phone form anyone can hand to a customer (3,329-district address picker, ID photo capture, feedback survey), a map dashboard the owner can check at any time, and a token-authenticated webhook with retry that keeps the main platform consistent without duplicate records. [Details →](https://how1ewang.github.io/#registration)
+Sales staff were collecting customer details on paper. In ten weeks that became a phone form anyone can hand to a customer (198 countries and regions to choose from, 3,329-district address picker, ID photo capture, feedback survey), a map dashboard the owner can check at any time, and a token-authenticated webhook with retry that keeps the main platform consistent without duplicate records. [Details →](https://how1ewang.github.io/#registration)
 
 ## What I bring
 
